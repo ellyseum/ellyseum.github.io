@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@types/diff": "^7.0.2",
-    "@webgpu/types": "^0.1.69",
+    "@webgpu/types": "^0.1.74",
     "autoprefixer": "^10.4.23",
     "cssnano": "^7.1.2",
     "husky": "^9.1.7",
