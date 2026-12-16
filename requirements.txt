@@ -2,4 +2,4 @@
 # Used by scripts/generate-embeddings.py
 
 sentence-transformers>=2.0.0
-requests>=2.25.0
+requests>=2.34.2
