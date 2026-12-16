@@ -9,7 +9,7 @@
     "secret": "wrangler secret put GROQ_API_KEY"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20240117.0",
-    "wrangler": "^3.0.0"
+    "@cloudflare/workers-types": "^5.20261210.1",
+    "wrangler": "^4.173.1"
   }
 }
