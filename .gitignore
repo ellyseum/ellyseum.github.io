@@ -73,3 +73,14 @@ _drafts/
 
 # Research data (raw test results, too large for git)
 research/
+
+# Agentic-dev artifacts
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.cursor/
+.cursorrules
+.github/copilot-instructions.md
+plans/
+docs/superpowers/
+.omega/
