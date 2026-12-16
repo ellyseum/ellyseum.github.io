@@ -1,5 +1,5 @@
 # Dependencies for embeddings generation
 # Used by scripts/generate-embeddings.py
 
-sentence-transformers>=2.0.0
+sentence-transformers>=6.3.0
 requests>=2.25.0
