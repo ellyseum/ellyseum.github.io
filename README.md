@@ -1,12 +1,14 @@
 # Ellyseum Blog Template
 
-A $0 inference stack pretending to be a blog. RAG runs in the browser via WebGPU — Qwen/Phi for chat, snowflake-arctic-embed-m for embeddings, no API key, no server, no spend. Devices without WebGPU fall back to a Cloudflare Worker proxying Groq's free tier.
-
-Built around that: a Jekyll blog template wrapped in a TypeScript plugin system, with a WebGL cosmic background, SPA navigation with flying-word transitions, and a Konami-code terminal that hides Snake, Matrix rain, and a roguelike. Every feature is a plugin — comment out a line in `src/ellyseum.config.ts` to disable it, or drop in your own.
-
+[![Build and Deploy](https://github.com/ellyseum/ellyseum.github.io/actions/workflows/build-and-deploy.yml/badge.svg)](https://github.com/ellyseum/ellyseum.github.io/actions/workflows/build-and-deploy.yml)
+[![quality](https://github.com/ellyseum/ellyseum.github.io/actions/workflows/quality.yml/badge.svg)](https://github.com/ellyseum/ellyseum.github.io/actions/workflows/quality.yml)
+[![License: MIT](https://img.shields.io/github/license/ellyseum/ellyseum.github.io)](LICENSE)
+[![Node.js](https://img.shields.io/badge/node-20-brightgreen)](https://nodejs.org/)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
 ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat&logo=webgl&logoColor=white)
 ![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=flat&logo=jekyll&logoColor=white)
+
+Source of the portfolio at [ellyseum.me](https://ellyseum.me): a Jekyll blog template wrapped in a TypeScript plugin system, with in-browser WebGPU RAG chat (Qwen/Phi for generation, snowflake-arctic-embed-m for embeddings, no API key, no server) that falls back to a Cloudflare Worker proxying Groq's free tier on devices without WebGPU, a WebGL cosmic background, SPA navigation with flying-word transitions, and a Konami-code terminal that hides Snake, Matrix rain, and a roguelike. Every feature is a plugin: comment out a line in `src/ellyseum.config.ts` to disable it, or drop in your own.
 
 ---
 
@@ -497,3 +499,5 @@ Gracefully degrades without WebGL. Respects `prefers-reduced-motion`.
 ## License
 
 MIT
+
+Author: [ellyseum](https://github.com/ellyseum). This repository does not accept outside contributions; issues are welcome. Security reports go through the repository's Security tab ("Report a vulnerability"); see [SECURITY.md](SECURITY.md).
